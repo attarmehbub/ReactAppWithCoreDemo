@@ -1,0 +1,11 @@
+.active-link {
+  font-weight: bold;
+  color: blue;
+  padding: 0.2rem;
+}
+
+.inactive-link {
+  padding: 0.2rem;
+  color: black;
+}
+
